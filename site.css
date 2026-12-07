@@ -7,6 +7,461 @@
 */
 
 
+/* =====================================
+   SNOOZE SHOWCASE
+===================================== */
+
+.snooze-showcase {
+    position: relative;
+    background-image:
+        linear-gradient(
+            rgba(240, 240, 240, 0.5),
+            rgba(240, 240, 240, 0.5)
+        ),
+        url("images/background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 70px 25px;
+    font-family: inherit;
+    overflow: hidden;
+}
+
+.snooze-showcase-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    border-radius: 20px;
+    overflow: hidden;
+    min-height: 650px;
+}
+
+
+/* =====================================
+   LEFT SIDE
+===================================== */
+
+.snooze-info {
+    background: #302F2D;
+    color: #EBE9E4;
+    padding: 55px 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.snooze-brand {
+    font-size: 35px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 50px;
+}
+
+.snooze-brand span {
+    color: #B57145;
+}
+
+.snooze-brand small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #B9B9B9;
+    margin-top: 5px;
+}
+
+.snooze-overline {
+    color: #B57145;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.snooze-intro h1 {
+    font-size: clamp(48px, 5vw, 72px);
+    line-height: 1.02;
+    margin: 20px 0;
+    color: #EBE9E4;
+    font-weight: 750;
+}
+
+.snooze-intro h1 span {
+    color: #B57145;
+}
+
+.snooze-intro p {
+    color: #B9B9B9;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 450px;
+    margin-bottom: 35px;
+}
+
+
+/* =====================================
+   FEATURES
+===================================== */
+
+.snooze-feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    border-top: 1px solid #514F4C;
+    padding-top: 28px;
+}
+
+.snooze-feature {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.snooze-feature-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    background: #514F4C;
+    color: #EBE9E4;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.snooze-feature h3 {
+    color: #EBE9E4;
+    font-size: 15px;
+    margin: 0 0 5px;
+}
+
+.snooze-feature p {
+    color: #B9B9B9;
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.snooze-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    margin-top: 38px;
+}
+
+.snooze-main-button {
+    background: #B57145;
+    color: #FFFFFF;
+    padding: 17px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: .25s ease;
+}
+
+.snooze-main-button:hover {
+    background: #EBE9E4;
+    color: #302F2D;
+}
+
+.snooze-main-button span {
+    margin-left: 12px;
+}
+
+.snooze-play-button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+    border: 1px solid #B9B9B9;
+    border-radius: 7px;
+    color: #EBE9E4;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.snooze-play-button:hover {
+    border-color: #B57145;
+    background: #514F4C;
+}
+
+.play-icon {
+    color: #B57145;
+    font-size: 25px;
+}
+
+.snooze-play-button small {
+    display: block;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.snooze-play-button strong {
+    display: block;
+    font-size: 14px;
+}
+
+.snooze-tagline {
+    color: #B9B9B9;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 30px;
+}
+
+
+/* =====================================
+   RIGHT SIDE
+===================================== */
+
+.snooze-visual {
+    background: #EBE9E4;
+    position: relative;
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.snooze-visual-glow {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: #B57145;
+    opacity: .13;
+    filter: blur(90px);
+    border-radius: 50%;
+}
+
+
+/* =====================================
+   PHONE MOCKUP
+===================================== */
+
+.snooze-phone {
+    position: relative;
+    z-index: 1;
+    width: 260px;
+    height: 510px;
+    padding: 9px;
+    background: #171716;
+    border-radius: 38px;
+    box-shadow:
+        0 30px 60px #302F2D50,
+        0 0 0 2px #514F4C;
+    transform: rotate(4deg);
+}
+
+.snooze-phone-screen {
+    height: 100%;
+    background: #302F2D;
+    border-radius: 30px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    color: #EBE9E4;
+}
+
+.snooze-phone-status {
+    display: flex;
+    justify-content: space-between;
+    padding: 17px 17px 12px;
+    font-size: 10px;
+    color: #B9B9B9;
+}
+
+.snooze-phone-header {
+    padding: 20px 18px;
+    font-size: 21px;
+    font-weight: 700;
+    border-bottom: 1px solid #514F4C;
+}
+
+.snooze-phone-alarms {
+    padding: 0 15px;
+}
+
+.snooze-alarm-row {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 21px 0;
+    border-bottom: 1px solid #514F4C;
+}
+
+.alarm-icon {
+    font-size: 22px;
+}
+
+.alarm-details {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 4px;
+}
+
+.alarm-details strong {
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.alarm-details small {
+    font-size: 10px;
+    color: #B9B9B9;
+}
+
+.alarm-toggle {
+    width: 35px;
+    height: 19px;
+    border-radius: 20px;
+    background: #777;
+    position: relative;
+}
+
+.alarm-toggle.active {
+    background: #B57145;
+}
+
+.alarm-toggle::after {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #EBE9E4;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+}
+
+.alarm-toggle.active::after {
+    left: 18px;
+}
+
+.snooze-add-button {
+    align-self: flex-end;
+    margin: auto 20px 15px;
+    width: 50px;
+    height: 50px;
+    background: #B57145;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 28px;
+}
+
+.snooze-phone-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #514F4C;
+    padding: 13px 5px;
+    font-size: 9px;
+    color: #B9B9B9;
+}
+
+.snooze-phone-nav div {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.snooze-phone-nav div span {
+    font-size: 19px;
+}
+
+.snooze-phone-nav .selected {
+    color: #B57145;
+}
+
+.snooze-visual-caption {
+    position: relative;
+    z-index: 1;
+    color: #514F4C;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 25px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+
+    .snooze-showcase-inner {
+        grid-template-columns: 1fr 0.85fr;
+    }
+
+    .snooze-info {
+        padding: 40px 30px;
+    }
+
+    .snooze-phone {
+        transform: scale(.88) rotate(3deg);
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .snooze-showcase {
+        padding: 25px 12px;
+    }
+
+    .snooze-showcase-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .snooze-info {
+        padding: 40px 25px;
+    }
+
+    .snooze-brand {
+        margin-bottom: 45px;
+    }
+
+    .snooze-intro h1 {
+        font-size: 53px;
+    }
+
+    .snooze-visual {
+        min-height: 590px;
+    }
+
+    .snooze-phone {
+        transform: rotate(2deg);
+    }
+
+    .snooze-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .snooze-main-button,
+    .snooze-play-button {
+        justify-content: center;
+        text-align: center;
+    }
+
+}
+
+
+
+
 /*GENERAL*/
 * {
     line-height: 1;
